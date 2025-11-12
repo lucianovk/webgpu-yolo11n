@@ -1,3 +1,8 @@
+requests
+pillow
+setuptools
+jinja2
+typeguard
 fastapi==0.115.5
 uvicorn[standard]==0.32.0
 starlette==0.41.2
